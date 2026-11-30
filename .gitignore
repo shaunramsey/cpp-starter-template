@@ -1,6 +1,51 @@
+# Compiled executables (Windows, Linux, macOS)
 *.exe
 *.out
+*.app
+main
+
+# Object files and precompiled headers
 *.o
 *.obj
+*.ko
+*.gch
+*.pch
+
+# Static and dynamic libraries
+*.a
+*.lib
+*.la
+*.lo
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Debug symbol files and crash dumps
 *.dSYM/
-main
+*.pdb
+*.ilk
+*.idb
+*.suo
+*.stackdump
+core
+vgcore.*
+
+# CMake / Build directories 
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile.cmake
+
+# OS-generated clutter
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep shared devcontainer and VS Code settings, ignore personal overrides
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
